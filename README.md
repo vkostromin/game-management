@@ -48,14 +48,6 @@ npx prisma migrate dev
 npx prisma db seed
 ```
 
-6. Create an admin user (optional - if not using seed):
-```bash
-# Run the create-admin script
-npm run create-admin
-# or
-yarn create-admin
-```
-
 ## Running the Application
 
 1. Start the development server:
